@@ -20,7 +20,8 @@ planned together with ChatGPT each time, posted automatically, then a short Kore
    (G-Class ads attracted only G-Wagon inquiries). Rotate brands.
 8. Message must sell the SERVICE ("tell us the car you want — we find it in Korea and export it"),
    not a single car in stock.
-9. Do not touch ads, budgets, payments, accounts or settings. Only create the one post.
+9. Organic post only. NEVER boost, promote or create any paid ad, and never touch existing ads, budgets, payments,
+   accounts or settings — the owner explicitly forbade paid ads from this task. Only create the one post.
 
 ## Steps
 1. `git clone https://github.com/song4027/evholdings-media && cd evholdings-media/daily`;
