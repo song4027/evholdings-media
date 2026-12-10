@@ -23,6 +23,34 @@ planned together with ChatGPT each time, posted automatically, then a short Kore
 9. Organic post only. NEVER boost, promote or create any paid ad, and never touch existing ads, budgets, payments,
    accounts or settings — the owner explicitly forbade paid ads from this task. Only create the one post.
 
+## Goal: attract GOOD buyers (owner's words: "좋은 바이어를 찾고 싶어")
+Serious buyers = dealers/showrooms, importers, fleet buyers and private buyers with a clear model + budget.
+Vary the message every day. Pick the theme by weekday (Asia/Seoul) and tell GPT the theme:
+
+| Day | Theme | Headline idea (adapt per language) |
+|---|---|---|
+| Mon | Sourcing service | "You choose. We source." / "Какое авто вам найти?" |
+| Tue | For dealers & showrooms (B2B, regular supply, several cars per order) | "Stock for your showroom — from Korea." |
+| Wed | Brand range: one model, but stress "any brand, Hyundai to Rolls-Royce" | "From Korea. Any brand." |
+| Thu | Process & transparency: photos/video and inspection report before purchase, export documents done by us | "See it before you buy." |
+| Fri | Why Korea: large choice of near-new imports and Korean models, left-hand drive | "Korea's market. Your next car." |
+| Sat | Request call: "What are your clients asking for?" (B2B) | "Your clients want it. We find it." |
+| Sun | Lifestyle/local landmark hero shot + sourcing line | free |
+Model mix: alternate luxury/super cars with high-volume models that sell in that market
+(KZ: Toyota Land Cruiser / Lexus LX, Camry, Hyundai Palisade/Santa Fe, Kia Sorento/Carnival, Genesis GV80, Mercedes, BMW, Porsche;
+UAE: Land Cruiser/Patrol-class SUVs, Lexus LX, Range Rover, Mercedes S/G/Maybach, Porsche, Ferrari, Lamborghini, Rolls-Royce).
+Do not claim specs/eligibility you can't verify (e.g., GCC spec, warranty).
+
+Caption must qualify buyers: end with "Send: model · year · budget · quantity · destination" (in the market language),
+plus DM + WhatsApp CTA.
+
+Hashtags (exactly 5, rotate, no city names): 2 market buyer tags + 2 B2B/trade tags + 1 brand/model tag. Pools:
+- KZ buyer: #автоизкореи #авторынок #автоподбор #купитьавто #машинаизкореи #автоказахстан
+- KZ trade: #автобизнес #автодилер #автоимпорт #экспортавто #автооптом
+- UAE buyer: #LuxuryCarsUAE #SupercarsUAE #CarsForSale #CarImport #CarSourcing
+- UAE trade: #CarDealer #CarExporter #CarTrading #AutoTrade #CarWholesale
+- brand/model: e.g. #Porsche911 #LandCruiser #RangeRover #Palisade #GV80 (match the car shown)
+
 ## Steps
 1. `git clone https://github.com/song4027/evholdings-media && cd evholdings-media/daily`;
    `pip install pillow --break-system-packages` if missing; check `python3 -c "from PIL import features;print(features.check('raqm'))"`
