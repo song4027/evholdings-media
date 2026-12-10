@@ -1,0 +1,7 @@
+# Daily post log
+
+| date | mkt | model | scene | headline | media_id |
+|---|---|---|---|---|---|
+| 2026-12-09 | KZ | Lamborghini Revuelto | Almaty mountains at sunset | Из Кореи — в Казахстан. | 18137513992664937 |
+| 2026-12-09 | UAE | Mercedes-AMG G 63 | Dubai skyline, Burj Khalifa at night | From Korea — to the UAE. | 18113133020524246 |
+| 2026-12-10 | KZ | 20-car real-photo reel | sourcing reel | Какое авто вам найти? | 18018364109759057 |
