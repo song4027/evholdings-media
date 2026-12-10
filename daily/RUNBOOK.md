@@ -26,7 +26,8 @@ planned together with ChatGPT each time, posted automatically, then a short Kore
 1. `git clone https://github.com/song4027/evholdings-media && cd evholdings-media/daily`;
    `pip install pillow --break-system-packages` if missing; check `python3 -c "from PIL import features;print(features.check('raqm'))"`
    (needed for the Arabic line; if False, omit `ar`).
-2. Read `log.md` (past posts) to pick a fresh model/scene.
+2. Read `log.md` (past posts) to pick a fresh model/scene. If `log.md` already has a row for TODAY (Asia/Seoul date)
+   and this market, it was posted manually — do nothing and report "오늘 <시장> 게시물은 이미 올라가 있어 건너뜀".
 3. Built-in browser on the owner's PC: load all `mcp__remote-devices__Claude_Browser__` tools in one ToolSearch.
    Open a new tab with `preview_start` url `https://chatgpt.com/` (start a NEW chat).
    If ChatGPT is not logged in or the browser/PC is unreachable: do not post; report in Korean that the PC or
