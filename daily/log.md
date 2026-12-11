@@ -9,3 +9,4 @@
 | 2026-12-11 | KZ | Hyundai Tucson (NX4 facelift) | Medeu mountain road, winter sunrise | Выбор за вами. Поиск — за нами. | 18004895654816723 (삭제됨 — 대표님이 앱에서 삭제) |
 | 2026-12-11 | KZ | Mercedes-Maybach GLS 600 (real stock photo) | showroom photo, dark layout | Maybach GLS 600. Найдём и ваш. | 18078863597595921 |
 | 2026-12-11 | UAE | Toyota Land Cruiser 300 (J300) | Dubai desert highway, Burj Khalifa skyline at sunset | Your Next Car. From Korea. | 18122030945522138 (대표님 삭제 요청 — 국내 미판매 차종) |
+| 2026-12-12 | UAE | Rolls-Royce Cullinan (real stock photo, replaces LC300) | showroom photo, dark layout | Cullinan. We'll find yours. | 18101189399673736 |
