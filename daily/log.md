@@ -7,3 +7,4 @@
 | 2026-12-10 | KZ | 20-car real-photo reel | sourcing reel | Какое авто вам найти? | 18018364109759057 |
 | 2026-12-10 | UAE | Range Rover Autobiography (L460) | Dubai DIFC financial district, blue hour | See it before you buy. | 18119597063161094 |
 | 2026-12-11 | KZ | Hyundai Tucson (NX4 facelift) | Medeu mountain road, winter sunrise | Выбор за вами. Поиск — за нами. | 18004895654816723 (삭제됨 — 대표님이 앱에서 삭제) |
+| 2026-12-11 | KZ | Mercedes-Maybach GLS 600 (real stock photo) | showroom photo, dark layout | Maybach GLS 600. Найдём и ваш. | 18078863597595921 |
