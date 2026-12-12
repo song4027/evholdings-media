@@ -1,0 +1,1040 @@
+{
+ "cul140": {
+  "brand": "ROLLS-ROYCE",
+  "model": "CULLINAN",
+  "line": "2021  ·  60,791 KM  ·  WHITE",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Red leather cabin",
+   "Mansory forged wheels",
+   "Panoramic sunroof",
+   "Rear lounge seats",
+   "Rear climate control",
+   "Umbrella in the door",
+   "6.75L V12 twin-turbo"
+  ],
+  "src": [
+   "001.jpg",
+   "000.jpg",
+   "003.jpg",
+   "008.jpg",
+   "018.jpg",
+   "020.jpg",
+   "021.jpg",
+   "023.jpg",
+   "004.jpg"
+  ]
+ },
+ "g63e": {
+  "brand": "MERCEDES-AMG",
+  "model": "G 63",
+  "line": "2020  ·  65,044 KM  ·  WHITE",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Red diamond-stitched leather",
+   "AMG wheels · red calipers",
+   "Widescreen cockpit",
+   "Sunroof",
+   "Rear seats",
+   "AMG illuminated sill",
+   "4.0L V8 biturbo"
+  ],
+  "src": [
+   "001.jpg",
+   "000.jpg",
+   "003.jpg",
+   "008.jpg",
+   "011.jpg",
+   "019.jpg",
+   "021.jpg",
+   "026.jpg",
+   "004.jpg"
+  ]
+ },
+ "urse": {
+  "brand": "LAMBORGHINI",
+  "model": "URUS SE",
+  "line": "2025  ·  16,473 KM  ·  YELLOW",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Black & yellow cabin",
+   "Green brake calipers",
+   "Hexagon-stitched seats",
+   "Red flip-cover start button",
+   "Plug-in hybrid",
+   "Panoramic roof",
+   "4.0L V8 twin-turbo hybrid"
+  ],
+  "src": [
+   "017.jpg",
+   "016.jpg",
+   "019.jpg",
+   "024.jpg",
+   "027.jpg",
+   "022.jpg",
+   "013.jpg",
+   "008.jpg",
+   "020.jpg"
+  ]
+ },
+ "gh7900": {
+  "brand": "ROLLS-ROYCE",
+  "model": "GHOST EXTENDED",
+  "line": "2024  ·  15,509 KM  ·  BLACK",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Starlight headliner",
+   "Orange leather rear lounge",
+   "Rear entertainment screens",
+   "Rear champagne cooler",
+   "Polished wheels",
+   "Umbrella in the door",
+   "6.75L V12 twin-turbo"
+  ],
+  "src": [
+   "009.jpg",
+   "031.jpg",
+   "043.jpg",
+   "029.jpg",
+   "003.jpg",
+   "030.jpg",
+   "016.jpg",
+   "005.jpg",
+   "012.jpg"
+  ]
+ },
+ "sf90": {
+  "brand": "FERRARI",
+  "model": "SF90 STRADALE",
+  "line": "2022  ·  WHITE  ·  PLUG-IN HYBRID",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Cream seats, red stripes",
+   "Red brake calipers",
+   "Curved digital cockpit",
+   "Passenger display",
+   "Gated shifter design",
+   "Sculpted side intakes",
+   "4.0L V8 twin-turbo + 3 e-motors"
+  ],
+  "src": [
+   "023.jpg",
+   "000.jpg",
+   "009.jpg",
+   "004.jpg",
+   "011.jpg",
+   "017.jpg",
+   "008.jpg",
+   "021.jpg",
+   "005.jpg"
+  ]
+ },
+ "cbb127": {
+  "brand": "ROLLS-ROYCE",
+  "model": "CULLINAN BLACK BADGE",
+  "line": "2021  ·  21,794 KM  ·  WHITE",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Orange & white leather cabin",
+   "Starlight headliner",
+   "Technical carbon fascia",
+   "Black Badge wheels",
+   "Rear centre console",
+   "Umbrella in the door",
+   "6.75L V12 twin-turbo"
+  ],
+  "src": [
+   "028.jpg",
+   "027.jpg",
+   "024.jpg",
+   "015.jpg",
+   "012.jpg",
+   "002.jpg",
+   "018.jpg",
+   "021.jpg",
+   "025.jpg"
+  ]
+ },
+ "sto": {
+  "brand": "LAMBORGHINI",
+  "model": "HURACÁN STO",
+  "line": "2022  ·  705 KM  ·  GREY",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Black & yellow cabin",
+   "Carbon rear wing",
+   "STO bucket seats",
+   "Yellow brake calipers",
+   "Vented front fenders",
+   "Toggle-switch panel",
+   "Louvred engine cover"
+  ],
+  "src": [
+   "013.jpg",
+   "012.jpg",
+   "015.jpg",
+   "008.jpg",
+   "003.jpg",
+   "020.jpg",
+   "006.jpg",
+   "000.jpg",
+   "016.jpg"
+  ]
+ },
+ "gls282": {
+  "brand": "MERCEDES-MAYBACH",
+  "model": "GLS 600",
+  "line": "2023  ·  17,016 KM  ·  SILVER",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Rear executive seats",
+   "Rear touch control tablet",
+   "Maybach multi-spoke wheels",
+   "Panoramic roof",
+   "Widescreen cockpit",
+   "Running boards",
+   "4.0L V8 biturbo"
+  ],
+  "src": [
+   "012.jpg",
+   "011.jpg",
+   "003.jpg",
+   "005.jpg",
+   "019.jpg",
+   "001.jpg",
+   "022.jpg",
+   "007.jpg",
+   "015.jpg"
+  ]
+ },
+ "p911": {
+  "brand": "PORSCHE",
+  "model": "911 CARRERA 4 GTS",
+  "line": "2023  ·  18,905 KM  ·  CABRIOLET",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Open-top cabin",
+   "Red brake calipers",
+   "BOSE surround sound",
+   "Carrera GTS sill plate",
+   "Sport Chrono clock",
+   "Sport seats",
+   "GT sport steering wheel"
+  ],
+  "src": [
+   "011.jpg",
+   "010.jpg",
+   "005.jpg",
+   "023.jpg",
+   "008.jpg",
+   "009.jpg",
+   "029.jpg",
+   "022.jpg",
+   "026.jpg"
+  ]
+ },
+ "wr331": {
+  "brand": "ROLLS-ROYCE",
+  "model": "WRAITH",
+  "line": "2019  ·  28,120 KM  ·  WHITE",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Two-tone ivory & black cabin",
+   "Rear-hinged coach doors",
+   "Rear seats",
+   "White-face dials",
+   "Alloy wheels",
+   "Umbrella in the door",
+   "6.6L V12 twin-turbo"
+  ],
+  "src": [
+   "001.jpg",
+   "000.jpg",
+   "003.jpg",
+   "010.jpg",
+   "021.jpg",
+   "012.jpg",
+   "008.jpg",
+   "024.jpg",
+   "004.jpg"
+  ]
+ },
+ "rev": {
+  "brand": "LAMBORGHINI",
+  "model": "REVUELTO",
+  "line": "2025  ·  366 KM  ·  BLUE",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Scissor doors",
+   "Light leather sport seats",
+   "Yellow brake calipers",
+   "Y-shaped LED headlights",
+   "Vertical touchscreen",
+   "Y-shaped tail lights",
+   "6.5L V12 + 3 e-motors"
+  ],
+  "src": [
+   "001.jpg",
+   "000.jpg",
+   "002.jpg",
+   "015.jpg",
+   "005.jpg",
+   "008.jpg",
+   "011.jpg",
+   "029.jpg",
+   "024.jpg"
+  ]
+ },
+ "s580n": {
+  "brand": "MERCEDES-MAYBACH",
+  "model": "S 580",
+  "line": "2022  ·  93,984 KM  ·  GREY",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Rear executive seats",
+   "Rear entertainment screens",
+   "Maybach illuminated sill",
+   "Maybach classic wheels",
+   "Panoramic roof",
+   "Ambient lighting",
+   "4.0L V8 biturbo"
+  ],
+  "src": [
+   "012.jpg",
+   "011.jpg",
+   "000.jpg",
+   "001.jpg",
+   "022.jpg",
+   "019.jpg",
+   "003.jpg",
+   "017.jpg",
+   "015.jpg"
+  ]
+ },
+ "puro": {
+  "brand": "FERRARI",
+  "model": "PUROSANGUE",
+  "line": "2025  ·  2,592 KM  ·  WHITE",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Red leather cabin",
+   "Red brake calipers",
+   "Rear-hinged rear doors",
+   "Four individual seats",
+   "Carbon shift paddles",
+   "Panoramic glass roof",
+   "6.5L naturally aspirated V12"
+  ],
+  "src": [
+   "026.jpg",
+   "025.jpg",
+   "002.jpg",
+   "003.jpg",
+   "015.jpg",
+   "016.jpg",
+   "008.jpg",
+   "018.jpg",
+   "029.jpg"
+  ]
+ },
+ "cul257": {
+  "brand": "ROLLS-ROYCE",
+  "model": "CULLINAN",
+  "line": "2023  ·  8,367 KM  ·  BLACK",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "White leather rear seats",
+   "Starlight headliner",
+   "Rear entertainment screens",
+   "Rear champagne cooler",
+   "Alloy wheels",
+   "Umbrella in the door",
+   "6.75L V12 twin-turbo"
+  ],
+  "src": [
+   "018.jpg",
+   "017.jpg",
+   "009.jpg",
+   "006.jpg",
+   "008.jpg",
+   "011.jpg",
+   "025.jpg",
+   "013.jpg",
+   "021.jpg"
+  ]
+ },
+ "urs105": {
+  "brand": "LAMBORGHINI",
+  "model": "URUS S",
+  "line": "2024  ·  8,610 KM  ·  YELLOW",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Black & red cabin",
+   "Red brake calipers",
+   "Hexagon-stitched seats",
+   "Red flip-cover start button",
+   "Panoramic roof",
+   "Rear climate control",
+   "4.0L V8 twin-turbo"
+  ],
+  "src": [
+   "023.jpg",
+   "022.jpg",
+   "025.jpg",
+   "000.jpg",
+   "012.jpg",
+   "028.jpg",
+   "011.jpg",
+   "010.jpg",
+   "026.jpg"
+  ]
+ },
+ "rrv": {
+  "brand": "LAND ROVER",
+  "model": "RANGE ROVER LWB",
+  "line": "2023  ·  61,372 KM  ·  WHITE",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Rear executive seats",
+   "Mansory multi-spoke wheels",
+   "Rear entertainment screens",
+   "Rear seat touch controls",
+   "Panoramic roof",
+   "Curved floating touchscreen",
+   "4.4L V8 twin-turbo"
+  ],
+  "src": [
+   "026.jpg",
+   "025.jpg",
+   "014.jpg",
+   "003.jpg",
+   "015.jpg",
+   "016.jpg",
+   "018.jpg",
+   "007.jpg",
+   "029.jpg"
+  ]
+ },
+ "gh4344": {
+  "brand": "ROLLS-ROYCE",
+  "model": "GHOST EXTENDED",
+  "line": "2021  ·  63,868 KM  ·  BLUE",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Orange leather rear lounge",
+   "Rear entertainment screens",
+   "Rear champagne cooler",
+   "Polished wheels",
+   "Illuminated rear vanity mirrors",
+   "Umbrella in the door",
+   "6.75L V12 twin-turbo"
+  ],
+  "src": [
+   "020.jpg",
+   "019.jpg",
+   "009.jpg",
+   "010.jpg",
+   "011.jpg",
+   "027.jpg",
+   "001.jpg",
+   "016.jpg",
+   "023.jpg"
+  ]
+ },
+ "urs192": {
+  "brand": "LAMBORGHINI",
+  "model": "URUS",
+  "line": "2021  ·  43,308 KM  ·  BLACK",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "White leather cabin",
+   "Red brake calipers",
+   "Hexagon-stitched seats",
+   "Panoramic roof",
+   "Rear climate control",
+   "Logo puddle lights",
+   "4.0L V8 twin-turbo"
+  ],
+  "src": [
+   "016.jpg",
+   "015.jpg",
+   "022.jpg",
+   "023.jpg",
+   "009.jpg",
+   "004.jpg",
+   "007.jpg",
+   "011.jpg",
+   "019.jpg"
+  ]
+ },
+ "f296": {
+  "brand": "FERRARI",
+  "model": "296 GTS",
+  "line": "2024  ·  6,115 KM  ·  GREEN",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg",
+   "09.jpg"
+  ],
+  "features": [
+   "Cream sport seats",
+   "Yellow brake calipers",
+   "Retractable hard top",
+   "Carbon steering wheel",
+   "Full digital cluster",
+   "Plug-in hybrid charging port",
+   "3.0L V6 twin-turbo + e-motor"
+  ],
+  "src": [
+   "024.jpg",
+   "029.jpg",
+   "031.jpg",
+   "006.jpg",
+   "007.jpg",
+   "018.jpg",
+   "010.jpg",
+   "014.jpg",
+   "023.jpg",
+   "003.jpg"
+  ]
+ },
+ "cgt161": {
+  "brand": "BENTLEY",
+  "model": "CONTINENTAL GT",
+  "line": "2024  ·  9,396 KM  ·  GREEN",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Two-tone leather cabin",
+   "Diamond-quilted door panels",
+   "Bentley alloy wheels",
+   "Bullseye air vents",
+   "Digital cockpit",
+   "Knurled gear selector",
+   "Illuminated Bentley sill"
+  ],
+  "src": [
+   "031.jpg",
+   "032.jpg",
+   "026.jpg",
+   "029.jpg",
+   "027.jpg",
+   "005.jpg",
+   "001.jpg",
+   "025.jpg",
+   "000.jpg"
+  ]
+ },
+ "gbb135": {
+  "brand": "ROLLS-ROYCE",
+  "model": "GHOST BLACK BADGE",
+  "line": "2023  ·  29,819 KM  ·  WHITE",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Orange leather cabin",
+   "Rear seats",
+   "Black Badge wheels",
+   "Infinity clock",
+   "Starlight headliner",
+   "Umbrella in the door",
+   "6.75L V12 twin-turbo"
+  ],
+  "src": [
+   "017.jpg",
+   "016.jpg",
+   "023.jpg",
+   "011.jpg",
+   "024.jpg",
+   "002.jpg",
+   "007.jpg",
+   "010.jpg",
+   "020.jpg"
+  ]
+ },
+ "gls177": {
+  "brand": "MERCEDES-MAYBACH",
+  "model": "GLS 600",
+  "line": "2024  ·  26,915 KM  ·  BLACK",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Rear executive seats",
+   "Rear touch control tablet",
+   "Rear entertainment screens",
+   "Maybach classic wheels",
+   "Panoramic roof",
+   "Running boards",
+   "4.0L V8 biturbo"
+  ],
+  "src": [
+   "029.jpg",
+   "028.jpg",
+   "020.jpg",
+   "021.jpg",
+   "022.jpg",
+   "006.jpg",
+   "023.jpg",
+   "025.jpg",
+   "002.jpg"
+  ]
+ },
+ "cay125": {
+  "brand": "PORSCHE",
+  "model": "CAYENNE COUPÉ",
+  "line": "2023  ·  36,941 KM  ·  BLACK",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Red leather cabin",
+   "Alloy wheels",
+   "BOSE surround sound",
+   "Sport steering wheel",
+   "Panoramic roof",
+   "Rear climate control",
+   "Wide touchscreen"
+  ],
+  "src": [
+   "001.jpg",
+   "028.jpg",
+   "007.jpg",
+   "008.jpg",
+   "025.jpg",
+   "011.jpg",
+   "019.jpg",
+   "022.jpg",
+   "014.jpg"
+  ]
+ },
+ "wr357": {
+  "brand": "ROLLS-ROYCE",
+  "model": "WRAITH",
+  "line": "2020  ·  30,598 KM  ·  COUPÉ",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Tan leather cabin",
+   "Starlight headliner",
+   "Umbrella in the door",
+   "Alloy wheels",
+   "Rolls-Royce clock",
+   "White-face dials",
+   "6.6L V12 twin-turbo"
+  ],
+  "src": [
+   "016.jpg",
+   "015.jpg",
+   "008.jpg",
+   "011.jpg",
+   "013.jpg",
+   "023.jpg",
+   "003.jpg",
+   "020.jpg",
+   "019.jpg"
+  ]
+ },
+ "urs146": {
+  "brand": "LAMBORGHINI",
+  "model": "URUS S",
+  "line": "2023  ·  8,940 KM  ·  GREEN",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Black & green cabin",
+   "Green brake calipers",
+   "Hexagon-stitched seats",
+   "Red flip-cover start button",
+   "Panoramic roof",
+   "Rear climate control",
+   "4.0L V8 twin-turbo"
+  ],
+  "src": [
+   "015.jpg",
+   "013.jpg",
+   "003.jpg",
+   "024.jpg",
+   "027.jpg",
+   "022.jpg",
+   "006.jpg",
+   "004.jpg",
+   "020.jpg"
+  ]
+ },
+ "gh277": {
+  "brand": "ROLLS-ROYCE",
+  "model": "GHOST EXTENDED",
+  "line": "2021  ·  64,611 KM  ·  BLACK",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Rear lounge seats",
+   "Rear entertainment screens",
+   "Starlight headliner",
+   "Polished wheels",
+   "Umbrella in the door",
+   "Illuminated Ghost sill",
+   "Rear seat controls"
+  ],
+  "src": [
+   "006.jpg",
+   "004.jpg",
+   "001.jpg",
+   "002.jpg",
+   "016.jpg",
+   "005.jpg",
+   "019.jpg",
+   "000.jpg",
+   "010.jpg"
+  ]
+ },
+ "s450": {
+  "brand": "MERCEDES-BENZ",
+  "model": "S-CLASS",
+  "line": "2022  ·  65,540 KM  ·  BLACK",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Rear executive seats",
+   "Rear touch control tablet",
+   "Panoramic roof",
+   "Multi-spoke wheels",
+   "Ambient lighting",
+   "Large central touchscreen",
+   "Digital instrument cluster"
+  ],
+  "src": [
+   "017.jpg",
+   "016.jpg",
+   "005.jpg",
+   "007.jpg",
+   "008.jpg",
+   "024.jpg",
+   "019.jpg",
+   "028.jpg",
+   "021.jpg"
+  ]
+ },
+ "v220": {
+  "brand": "MERCEDES-BENZ",
+  "model": "V 220 d HIGH LIMOUSINE",
+  "line": "2023  ·  3,349 KM  ·  BLACK",
+  "hero": "00.jpg",
+  "photos": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg"
+  ],
+  "features": [
+   "Captain seats",
+   "Raised roof with LED lighting",
+   "Starlight-style headliner",
+   "Pull-out storage drawer",
+   "Alloy wheels",
+   "Diamond-stitched front seats",
+   "Wood-floor cabin"
+  ],
+  "src": [
+   "009.jpg",
+   "007.jpg",
+   "000.jpg",
+   "003.jpg",
+   "001.jpg",
+   "004.jpg",
+   "016.jpg",
+   "015.jpg",
+   "017.jpg"
+  ]
+ }
+}
