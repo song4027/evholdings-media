@@ -12,3 +12,4 @@
 | 2026-12-12 | UAE | Rolls-Royce Cullinan (real stock photo, replaces LC300) | showroom photo, dark layout | Cullinan. We'll find yours. | 18101189399673736 |
 | 2026-12-12 | KZ | Kia Sportage (NQ5 facelift) | Almaty Esentai business district, winter blue hour | Что ищут ваши клиенты? | 18650014795028337 |
 | 2026-12-12 | ALL | Rolls-Royce Ghost Black Badge (real stock, GPT dark-studio bg, 5-photo carousel) | dark concrete studio | (no text) | 18078472397773787 |
+| 2026-12-13 | KZ | Hyundai Palisade (LX3, 2nd gen) | Kok-Tobe viewpoint, Tian Shan, winter golden hour | Ваше авто мечты — прямо из Кореи | 17913598605668726 |
