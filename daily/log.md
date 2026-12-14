@@ -14,3 +14,4 @@
 | 2026-12-12 | ALL | Rolls-Royce Ghost Black Badge (real stock, GPT dark-studio bg, 5-photo carousel) | dark concrete studio | (no text) | 18078472397773787 |
 | 2026-12-13 | KZ | Hyundai Palisade (LX3, 2nd gen) | Kok-Tobe viewpoint, Tian Shan, winter golden hour | Ваше авто мечты — прямо из Кореи | 17913598605668726 |
 | 2026-12-13 | UAE | Lexus LX 700h (J310) | Palm Jumeirah coastal road, Atlantis The Royal, golden hour | Your Dream Car. Sourced in Korea. | 18138335291494313 |
+| 2026-12-14 | UAE | Lamborghini Urus SE (Verde Scandal) | Dubai Marina waterfront, yachts & towers, golden hour | You choose. We source. | 18168755164495317 |
