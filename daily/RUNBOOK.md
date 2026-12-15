@@ -68,10 +68,19 @@ Hashtags (exactly 5, rotate, no city names): 2 market buyer tags + 2 B2B/trade t
    (c) copy: tag line (≤5 words), headline line1 + line2 (each ≤ ~18 chars), sub1 (≤60 chars), sub2 (≤50 chars),
        for UAE also one Arabic line (≤6 words); caption (≤600 chars, CTA DM/WhatsApp, ≤5 hashtags).
    Review GPT's answer against the rules; fix anything that breaks them (you decide, you are the editor).
-5. Ask GPT to generate the image: "photorealistic automotive advertising photo, portrait 4:5, <model> (real current
-   generation, accurate design, real badges), <scene>, car in lower half, front three-quarter view, upper 45% calm
-   sky/background with no objects (space for text), no text, no watermark, licence plate blank, cinematic lighting".
-   Wait until generation finishes.
+5. CAR IMAGE — owner feedback 2026-12-15: fully AI-generated cars looked wrong (an Urus SUV came out low and flat
+   like a sports car). From now on:
+   (a) PREFERRED: use OUR REAL stock photo of the chosen model from `stock/<key>/00.jpg` (see `stock/inventory.json`,
+       skip keys in `stock/sold.txt`). Upload it to ChatGPT with the <img crossOrigin> + DataTransfer method from
+       STOCK_RUNBOOK.md step 4 and ask: "차량 자체는 절대 바꾸지 마(차체 비율·높이·색상·휠·엠블럼·번호판 커버 그대로).
+       배경과 조명만 <scene>으로 바꿔. 세로 4:5, 차는 화면 아래쪽 절반, 위쪽 45%는 하늘/여백, 차 밑 자연스러운 그림자, 포토리얼."
+       This keeps real proportions. Use the real stock model even if GPT suggested another car.
+   (b) Only if the market needs a model we do not have in stock (e.g. a volume model), generate it — and add to the
+       prompt: "exact factory proportions and ride height of the real <model>, not lowered, not widened, not stretched,
+       SUVs must look tall like the real SUV". 
+   REVIEW before posting (mandatory): compare the car with real photos of that model you know — roof height vs wheel
+   size, ground clearance, body length. If an SUV looks low/flat, a sedan looks stretched, wheels look oversized, or
+   badges/lights are wrong → reject and regenerate (max 2), else skip posting and report.
 6. Extract the image with `javascript_tool` on the ChatGPT tab (largest generated image in the last reply):
    ```js
    (async()=>{const imgs=[...document.querySelectorAll('img')].filter(i=>i.naturalWidth>=700);
