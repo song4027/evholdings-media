@@ -16,3 +16,4 @@
 | 2026-12-13 | UAE | Lexus LX 700h (J310) | Palm Jumeirah coastal road, Atlantis The Royal, golden hour | Your Dream Car. Sourced in Korea. | 18138335291494313 |
 | 2026-12-14 | UAE | Lamborghini Urus SE (Verde Scandal) | Dubai Marina waterfront, yachts & towers, golden hour | You choose. We source. | 18168755164495317 (대표님 삭제 — AI 비율 왜곡, SUV가 납작하게 나옴) |
 | 2026-12-15 | KZ | Porsche Cayenne Coupé (real stock photo cay125, GPT background) | Almaty tree-lined avenue, snowy Alatau, winter blue hour | Авто из Кореи для вашего бизнеса | 18145721629654415 |
+| 2026-12-15 | UAE | Mercedes-Maybach S 580 (real stock photo s580n, GPT background) | Dubai showroom plaza, Burj Khalifa skyline at dusk | Your showroom, stocked from Korea. | 18024228593734318 |
