@@ -18,3 +18,5 @@
 | 2026-12-15 | KZ | Porsche Cayenne Coupé (real stock photo cay125, GPT background) | Almaty tree-lined avenue, snowy Alatau, winter blue hour | Авто из Кореи для вашего бизнеса | 18145721629654415 |
 | 2026-12-15 | UAE | Mercedes-Maybach S 580 (real stock photo s580n, GPT background) | Dubai showroom plaza, Burj Khalifa skyline at dusk | Your showroom, stocked from Korea. | 18024228593734318 |
 | 2026-12-16 | KZ | Range Rover LWB (L460, real stock photo rrv, GPT background) | Almaty foothills stone terrace, snowy Tian Shan, winter morning | Любая марка. Выбор за вами. | 18143926810555002 |
+
+| 2026-12-16 | UAE | Ferrari Purosangue (real stock photo puro, GPT background) | Al Qudra desert road, dunes, sunset | From Korea. Any brand. | 18081106937589613 |
