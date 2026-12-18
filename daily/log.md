@@ -21,3 +21,4 @@
 | 2026-12-16 | UAE | Ferrari Purosangue (real stock photo puro, GPT background) | Al Qudra desert road, dunes, sunset | From Korea. Any brand. | 18081106937589613 |
 | 2026-12-17 | KZ | Mercedes-Benz S-Class (W223, real stock photo s450, GPT background) | modern glass/stone business building, snowy Tian Shan, winter morning | Сначала осмотр. Потом покупка. | 17900850291683794 |
 | 2026-12-17 | UAE | Bentley Continental GT (real stock photo cgt161, GPT background) | Al Seef-style heritage district, wind towers, late-afternoon sun | Know the car. Then decide. | 18364400548221904 |
+| 2026-12-18 | KZ | Rolls-Royce Cullinan (real stock photo cul257, GPT background) | modern stone residence driveway, snowy firs, Tian Shan, winter golden hour | Корея — это выбор. Авто под запрос. | 18124771658085278 |
