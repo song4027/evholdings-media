@@ -22,3 +22,5 @@
 | 2026-12-17 | KZ | Mercedes-Benz S-Class (W223, real stock photo s450, GPT background) | modern glass/stone business building, snowy Tian Shan, winter morning | Сначала осмотр. Потом покупка. | 17900850291683794 |
 | 2026-12-17 | UAE | Bentley Continental GT (real stock photo cgt161, GPT background) | Al Seef-style heritage district, wind towers, late-afternoon sun | Know the car. Then decide. | 18364400548221904 |
 | 2026-12-18 | KZ | Rolls-Royce Cullinan (real stock photo cul257, GPT background) | modern stone residence driveway, snowy firs, Tian Shan, winter golden hour | Корея — это выбор. Авто под запрос. | 18124771658085278 |
+
+| 2026-12-18 | UAE | Porsche 911 Carrera 4 GTS Cabriolet (real stock photo p911, GPT background) | Hatta mountain road viewpoint, Hajar Mountains, late-afternoon sun | More Choice. From Korea. | 18661409692035260 |
