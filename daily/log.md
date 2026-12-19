@@ -24,3 +24,4 @@
 | 2026-12-18 | KZ | Rolls-Royce Cullinan (real stock photo cul257, GPT background) | modern stone residence driveway, snowy firs, Tian Shan, winter golden hour | Корея — это выбор. Авто под запрос. | 18124771658085278 |
 | 2026-12-18 | UAE | Porsche 911 Carrera 4 GTS Cabriolet (real stock photo p911, GPT background) | Hatta mountain road viewpoint, Hajar Mountains, late-afternoon sun | More Choice. From Korea. | 18661409692035260 |
 | 2026-12-19 | KZ | Mercedes-Maybach GLS 600 (real stock photo gls282, GPT background) | modern timber mountain resort driveway, snowy firs, Tian Shan, winter golden hour | Ваш клиент ищет. Мы найдём. | 17907663630675354 |
+| 2026-12-19 | UAE | Lamborghini Revuelto (real stock photo rev, GPT background) | Dubai Design District-style plaza, sandstone & bronze facades, winter golden hour | Your clients want it. We find it. | 17934623913439465 |
