@@ -26,3 +26,4 @@
 | 2026-12-19 | KZ | Mercedes-Maybach GLS 600 (real stock photo gls282, GPT background) | modern timber mountain resort driveway, snowy firs, Tian Shan, winter golden hour | Ваш клиент ищет. Мы найдём. | 17907663630675354 |
 | 2026-12-19 | UAE | Lamborghini Revuelto (real stock photo rev, GPT background) | Dubai Design District-style plaza, sandstone & bronze facades, winter golden hour | Your clients want it. We find it. | 17934623913439465 |
 | 2026-12-20 | KZ | Lamborghini Urus S (real stock photo urs146, GPT background) | Kok-Tobe-style stone terrace, Almaty TV tower, city & Tian Shan, winter golden hour | Назовите авто. Найдём в Корее. | 18432970810159313 |
+| 2026-12-20 | UAE | Rolls-Royce Ghost Extended (real stock photo gh7900, GPT background) | Dubai Creek Harbour-style waterfront plaza, distant Burj Khalifa skyline, dusk | One Request. Sourced in Korea. | 18122599688101184 |
