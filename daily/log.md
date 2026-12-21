@@ -28,3 +28,4 @@
 | 2026-12-20 | KZ | Lamborghini Urus S (real stock photo urs146, GPT background) | Kok-Tobe-style stone terrace, Almaty TV tower, city & Tian Shan, winter golden hour | Назовите авто. Найдём в Корее. | 18432970810159313 |
 | 2026-12-20 | UAE | Rolls-Royce Ghost Extended (real stock photo gh7900, GPT background) | Dubai Creek Harbour-style waterfront plaza, distant Burj Khalifa skyline, dusk | One Request. Sourced in Korea. | 18122599688101184 |
 | 2026-12-21 | KZ | Ferrari SF90 Stradale (real stock photo sf90, GPT background) | Tian Shan mountain-road viewpoint, snowy firs, pre-sunrise alpenglow | Ваш запрос — наш ориентир. | 17963593899018280 |
+| 2026-12-21 | UAE | Ferrari 296 GTS (real stock photo f296, GPT background) | luxury villa community driveway, date palms, winter golden hour | Your Wishlist. Our Search. | 18084835880380212 |
