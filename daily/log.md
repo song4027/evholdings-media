@@ -30,3 +30,4 @@
 | 2026-12-21 | KZ | Ferrari SF90 Stradale (real stock photo sf90, GPT background) | Tian Shan mountain-road viewpoint, snowy firs, pre-sunrise alpenglow | Ваш запрос — наш ориентир. | 17963593899018280 |
 | 2026-12-21 | UAE | Ferrari 296 GTS (real stock photo f296, GPT background) | luxury villa community driveway, date palms, winter golden hour | Your Wishlist. Our Search. | 18084835880380212 |
 | 2026-12-22 | KZ | Range Rover LWB (L460, real stock photo rrv, GPT background) | Esentai-style stone & glass business district, snowy Tian Shan, winter morning | Поставки из Кореи для вашего салона | 18105114122426960 |
+| 2026-12-22 | UAE | Porsche Cayenne Coupé (real stock photo cay125, GPT background) | One Za'abeel-style business district driveway, glass & stone towers, winter morning | Your Next Order. Sourced in Korea. | 18183101407449784 |
