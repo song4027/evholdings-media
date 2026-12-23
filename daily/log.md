@@ -32,3 +32,4 @@
 | 2026-12-22 | KZ | Range Rover LWB (L460, real stock photo rrv, GPT background) | Esentai-style stone & glass business district, snowy Tian Shan, winter morning | Поставки из Кореи для вашего салона | 18105114122426960 |
 | 2026-12-22 | UAE | Porsche Cayenne Coupé (real stock photo cay125, GPT background) | One Za'abeel-style business district driveway, glass & stone towers, winter morning | Your Next Order. Sourced in Korea. | 18183101407449784 |
 | 2026-12-23 | KZ | Bentley Continental GT (real stock photo cgt161, GPT background) | modern beige stone & bronze residence driveway, snowy firs, Tian Shan, winter late-afternoon | От Hyundai до Rolls-Royce. | 18108109862034605 |
+| 2026-12-23 | UAE | Lamborghini Huracán STO (real stock photo sto, GPT background) | Dubai outskirts desert road, dunes, distant Burj Khalifa skyline, golden hour | Any Brand. One Partner. | 18162267370476747 |
