@@ -35,3 +35,4 @@
 | 2026-12-23 | UAE | Lamborghini Huracán STO (real stock photo sto, GPT background) | Dubai outskirts desert road, dunes, distant Burj Khalifa skyline, golden hour | Any Brand. One Partner. | 18162267370476747 |
 | 2026-12-24 | KZ | Mercedes-Maybach S 580 (real stock photo s580n, GPT background) | Medeu mountain viewpoint, snowy Tian Shan, rink lights, winter blue hour | Видео и отчёт — до покупки. | 17926259913531258 |
 | 2026-12-24 | UAE | Rolls-Royce Cullinan Black Badge (real stock photo cbb127, GPT background) | Al Barari-style villa driveway, dark stone & bronze facade, palms, winter late-afternoon | Details first. Your decision. | 18125494030971817 |
+| 2026-12-25 | KZ | Mercedes-Benz V 220 d High Limousine (real stock photo v220, GPT background) | Almaty upscale residence driveway (First President's Park area), snowy firs, Tian Shan, winter sunset | Рынок Кореи. Ваш выбор. | 18105841388554041 |
