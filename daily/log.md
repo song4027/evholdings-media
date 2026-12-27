@@ -40,3 +40,4 @@
 | 2026-12-26 | KZ | Rolls-Royce Wraith (real stock photo wr331, GPT background) | Shymbulak-style Tian Shan ski-resort plaza, timber & glass chalet, snowy firs, winter sunset | Запрос клиента? Найдём в Корее. | 17901148278616795 |
 | 2026-12-26 | UAE | Mercedes-Maybach GLS 600 (real stock photo gls282, GPT background) | Dubai Opera-style plaza, curved glass & bronze facade, Burj Khalifa skyline, winter late-afternoon | Client requests? We source in Korea. | 18134046037910316 |
 | 2026-12-27 | KZ | Ferrari Purosangue (real stock photo puro, GPT background) | Big Almaty Lake viewpoint, frozen turquoise lake, snowy Tian Shan & firs, winter late-afternoon | Любое авто — из Кореи к вам. | 18116931119627602 |
+| 2026-12-27 | UAE | Rolls-Royce Ghost Black Badge (real stock photo gbb135, GPT background) | Palm Jumeirah promenade, Atlantis The Royal across the water, palms, winter late-afternoon | Your Dubai Drive. Sourced in Korea. | 18118910057464032 |
