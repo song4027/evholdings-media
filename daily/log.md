@@ -39,3 +39,4 @@
 | 2026-12-25 | UAE | Lamborghini Urus S (real stock photo urs105, GPT background) | DIFC-style financial district driveway, beige stone & bronze, Burj Khalifa skyline, winter late-afternoon | Korea's Market. Your Next Car. | 17926618629524147 |
 | 2026-12-26 | KZ | Rolls-Royce Wraith (real stock photo wr331, GPT background) | Shymbulak-style Tian Shan ski-resort plaza, timber & glass chalet, snowy firs, winter sunset | Запрос клиента? Найдём в Корее. | 17901148278616795 |
 | 2026-12-26 | UAE | Mercedes-Maybach GLS 600 (real stock photo gls282, GPT background) | Dubai Opera-style plaza, curved glass & bronze facade, Burj Khalifa skyline, winter late-afternoon | Client requests? We source in Korea. | 18134046037910316 |
+| 2026-12-27 | KZ | Ferrari Purosangue (real stock photo puro, GPT background) | Big Almaty Lake viewpoint, frozen turquoise lake, snowy Tian Shan & firs, winter late-afternoon | Любое авто — из Кореи к вам. | 18116931119627602 |
